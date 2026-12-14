@@ -248,7 +248,7 @@
     SICSS-Singapore, 20 July 2026, NUS, and maintained since as a standing reference.
     Preprints are linked to arXiv; published versions are linked by DOI. Where a paper
     exists in both forms, cite the published version.
-    Last updated 8 November 2026.
+    Last updated 14 December 2026.
   </footer>
 </div>
 
@@ -665,7 +665,7 @@ const DATA = [
       {
         title: "Stop Drawing Scientific Claims from LLM Social Simulations Without Robustness Audits",
         authors: "Jinyi Ye, Lei Cao, Ding Chen, Emilio Ferrara",
-        venue: "arXiv:2605.18890, 2026 (preprint)",
+        venue: "SocialAgent@NeurIPS 2026 (Oral) · arXiv:2605.18890",
         why: "The one to cite <b>before you run an agent simulation</b>: surface choices that look cosmetic — persona wording, action ordering, decoding settings — swing population-level outcomes. A single run is a sample of one from a distribution nobody has characterized.",
         arxiv: "2605.18890",
         bib: `@article{ye2026robustnessaudits,
@@ -681,6 +681,20 @@ const DATA = [
   {
     sec: "05", secTitle: "Era of Agents — coordination and the machine audience",
     items: [
+      {
+        title: "AI swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities",
+        authors: "Jonas R. Kunst, Daniel T. Schroeder, ..., Emilio Ferrara, ..., Anton Gollwitzer",
+        venue: "arXiv:2612.12012, 2026 (preprint)",
+        why: "Cite for expert consensus on the agentic-swarm horizon: a Delphi study of <b>63 experts across eight fields</b> finds 29 of 41 AI-swarm threats likely within two years (led by false political narratives) while <b>none of 39 countermeasures</b> is rated both effective and feasible, framing defense as primarily a governance problem.",
+        arxiv: "2612.12012",
+        bib: `@misc{kunst2026aiswarms,
+  title         = {{AI} swarms and democracy: Expert forecasts of threats, countermeasures, and opportunities},
+  author        = {Kunst, Jonas R. and Schroeder, Daniel T. and Ferrara, Emilio and Gollwitzer, Anton and others},
+  year          = {2026},
+  eprint        = {2612.12012},
+  archivePrefix = {arXiv}
+}`
+      },
       {
         title: "Emergent Coordinated Behaviors in Networked LLM Agents: Modeling the Strategic Dynamics of Information Operations",
         authors: "Gian Marco Orlando, Jinyi Ye, Valerio La Gatta, Mahdi Saeedi, Vincenzo Moscato, Emilio Ferrara, Luca Luceri",
@@ -721,15 +735,34 @@ const DATA = [
     sec: "06", secTitle: "Defense",
     items: [
       {
+        title: "Promises and pitfalls of community moderation on social media",
+        authors: "Isabelle Augenstein, Michiel A. Bakker, Tanmoy Chakraborty, David Corney, Emilio Ferrara, Iryna Gurevych, Scott Hale, Eduard Hovy, Heng Ji, Irene Larraz, Filippo Menczer, Preslav Nakov, Paolo Papotti, Dhruv Sahnan, Greta Warren, Giovanni Zagni",
+        venue: "PNAS 123(48), e2518033123, 2026",
+        why: "Cite on the shift from centralized fact-checking to <b>crowdsourced community moderation</b> (such as Community Notes): examines where community-driven verification scales and where partisan dynamics, coverage gaps, and coordination risks limit its reliability.",
+        doi: "10.1073/pnas.2518033123",
+        bib: `@article{augenstein2026community,
+  title   = {Promises and pitfalls of community moderation on social media},
+  author  = {Augenstein, Isabelle and Bakker, Michiel A. and Chakraborty, Tanmoy and Corney, David and Ferrara, Emilio and Gurevych, Iryna and Hale, Scott and Hovy, Eduard and Ji, Heng and Larraz, Irene and Menczer, Filippo and Nakov, Preslav and Papotti, Paolo and Sahnan, Dhruv and Warren, Greta and Zagni, Giovanni},
+  journal = {Proceedings of the National Academy of Sciences},
+  volume  = {123},
+  number  = {48},
+  pages   = {e2518033123},
+  year    = {2026},
+  doi     = {10.1073/pnas.2518033123}
+}`
+      },
+      {
         title: "Temporal signatures of coordination: detecting and anticipating influence operations on social media",
         authors: "Simone Mungari, Emilio Ferrara, Luca Luceri",
-        venue: "EPJ Data Science, 2026",
+        venue: "EPJ Data Science 15(1), 2026",
         why: "Treats defense as two jobs rather than one: telling operators apart from ordinary users, and forecasting who they will reach next. On five state-attributed campaigns (China, Cuba, Iran, Russia, UAE), organic adoption of campaign hashtags and URLs is statistically associated with prior exposure to campaign accounts in <b>four of the five</b>. Two modules follow: IOBoost, a light supervised classifier on temporal, activity, and network-motif features, reaches an <b>average F1 of 97.5%</b> and generalizes across campaigns; IOLink, a graph neural network over the interaction network, predicts future operator&ndash;organic contacts at <b>86% ROC-AUC</b>.",
         doi: "10.1140/epjds/s13688-026-00693-8",
         bib: `@article{mungari2026temporal,
   title   = {Temporal signatures of coordination: detecting and anticipating influence operations on social media},
   author  = {Mungari, Simone and Ferrara, Emilio and Luceri, Luca},
   journal = {EPJ Data Science},
+  volume  = {15},
+  number  = {1},
   year    = {2026},
   doi     = {10.1140/epjds/s13688-026-00693-8}
 }`
@@ -737,15 +770,16 @@ const DATA = [
       {
         title: "Cross-Platform Narrative Prediction: Leveraging Platform-Invariant Discourse Networks",
         authors: "Patrick Gerard, Luca Luceri, Leonardo Blas, Emilio Ferrara",
-        venue: "arXiv:2510.09464, 2025 (preprint)",
+        venue: "WWW '26 · also arXiv:2510.09464",
         why: "The defender's-edge result: the same narrative wears a platform-specific costume, but the underlying discourse structure is stable enough to predict where it surfaces next. Cite for <b>cross-platform early warning</b>.",
         arxiv: "2510.09464",
-        bib: `@article{gerard2025crossplatform,
-  title   = {Cross-Platform Narrative Prediction: Leveraging Platform-Invariant Discourse Networks},
-  author  = {Gerard, Patrick and Luceri, Luca and Blas, Leonardo and Ferrara, Emilio},
-  journal = {arXiv preprint arXiv:2510.09464},
-  year    = {2025},
-  url     = {https://arxiv.org/abs/2510.09464}
+        url: "https://dl.acm.org/doi/10.1145/3774904.3792697",
+        bib: `@inproceedings{gerard2026crossplatform,
+  title     = {Cross-Platform Narrative Prediction: Leveraging Platform-Invariant Discourse Networks},
+  author    = {Gerard, Patrick and Luceri, Luca and Blas, Leonardo and Ferrara, Emilio},
+  booktitle = {Proceedings of the ACM Web Conference 2026},
+  year      = {2026},
+  url       = {https://dl.acm.org/doi/10.1145/3774904.3792697}
 }`
       },
       {
